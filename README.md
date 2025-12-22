@@ -70,6 +70,3 @@ The interface has been overhauled to use a cohesive design system based on Tailw
 - "Peak Hours" are defined by a start/end hour range in the pricing rule's condition (JSON).
 - Equipment inventory is global (shared across all courts).
 - Coaches work fixed hours (simplified to daily availability for this MVP).
-
----
-*Ready for interview/production review.*
